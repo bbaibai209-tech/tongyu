@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#f4f3ee" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content="同昱个人作品集 · 平面设计、视频剪辑与小昱 IP 形象。" />
+    <script>
+      window.tyFirst=fetch('./catalog.json?visit='+Date.now().toString(36),{cache:'no-store',credentials:'omit',redirect:'error'}).then(r=>r.ok?r:null).catch(()=>null)
+      window.addEventListener('error',function(e){
+        if(!(e.target instanceof HTMLScriptElement)||!e.target.src)return
+        var u=new URL(location.href)
+        if(!u.searchParams.has('reload')){
+          u.searchParams.set('reload',Date.now().toString(36))
+          location.replace(u.href)
+        }
+      },true)
+    </script>
+    <title>同昱 · 作品集</title>
+    <link rel="icon" href="./brand/favicon.svg" />
+    <link rel="preload" href="./brand/heavy.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./brand/mont.woff2" as="font" type="font/woff2" crossorigin />
+    <script type="module" crossorigin src="./assets/index-B_tzx-ch.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dni-sTbm.css">
+  </head>
+  <body style="margin: 0; background: #f4f3ee">
+    <div id="root"><div style="display:grid;place-content:center;min-height:100svh;text-align:center;font:14px Arial,sans-serif"><img alt="同昱" width="140" height="49" src="./brand/logo.svg" style="margin:auto"/><p>正在打开作品集…</p><a href="" style="color:#111">重新加载</a><noscript>请启用 JavaScript 以浏览同昱作品。</noscript></div></div>
+  </body>
+</html>
